@@ -2,6 +2,8 @@
 
 A mobile-based self-checkout platform that lets customers scan, bill, and pay for items independently — with weight verification at exit to prevent theft and billing errors.
 
+> **Repository status:** Documentation only — this repository describes the concept, working, and outcome of a mobile smart self-checkout billing system with exit weight verification. Source code is not included in this repository.
+
 ## Problem
 Traditional billing counters and fixed self-checkout kiosks suffer from congestion at peak hours, high hardware costs, and limited interoperability across stores — reducing operational efficiency and degrading the shopping experience.
 
